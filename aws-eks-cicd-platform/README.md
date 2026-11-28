@@ -12,6 +12,20 @@ A retail engineering team needs repeatable releases for a containerized API. Cod
 ## Architecture
 ![AWS DevOps reference architecture](docs/architecture.svg)
 
+## Project visual gallery
+
+### CI/CD deployment flow
+![CI/CD deployment flow](docs/deployment-flow.svg)
+
+### Security layers
+![Security layers](docs/security-layers.svg)
+
+### Observability and incident response
+![Observability map](docs/observability-map.svg)
+
+### Network layout
+![AWS network layout](docs/network-layout.svg)
+
 ## Technology stack
 - AWS: VPC, public/private subnets, IAM, ECR, EKS, ALB, RDS, CloudWatch
 - CI/CD: Jenkins declarative pipeline
@@ -36,7 +50,7 @@ A retail engineering team needs repeatable releases for a containerized API. Cod
 - docker/ — Dockerfile
 - k8s/ — Deployment, Service, HPA and ConfigMap
 - terraform/ — AWS infrastructure implementation plan
-- docs/ — architecture image, interview guide and runbook
+- docs/ — architecture diagrams, interview guide and runbook
 - Jenkinsfile — declarative pipeline example
 
 ## Run locally
